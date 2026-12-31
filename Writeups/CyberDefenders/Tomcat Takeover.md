@@ -68,6 +68,8 @@ Con clickear en las primeras consultas, podemos ver en el **User-Agent** una her
 
 Luego de un extenso ataque de enumeración, vemos que encontró un directorio relacionado al panel de administración del servidor. El servidor entregó el código de respuesta **302 (Found)**.
 
+<img width="1916" height="878" alt="Peticiones GET a /manager en Wireshark con la respuesta 302 Found del servidor" src="https://dsandili06.github.io/investigations/tomcat-takeover/tomcat-takeover-manager.webp" />
+
 > **R:** `/manager`
 
 ### 6. Credenciales del panel
