@@ -5,6 +5,7 @@ Cada caso tiene el proceso completo: qué busqué, qué encontré y cómo llegu�
 Principalmente CyberDefenders, con foco en memoria, disco, red y malware.
 
 - `Writeups/CyberDefenders/`
+- `Writeups/BlueTeamLabsOnline/`
 
 ---
 

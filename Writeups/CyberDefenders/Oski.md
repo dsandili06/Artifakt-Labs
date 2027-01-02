@@ -5,6 +5,8 @@
 **Contexto**: Un contador recibió un email **"Urgent New Order"** con adjunto PPT que contenía información falsa de pedido. El SIEM alertó sobre descarga de archivo malicioso vinculado al PPT.  
 **Objetivo**: Analizar el comportamiento del malware, identificar IOCs y mapear TTPs MITRE ATT&CK.
 
+**Tácticas**: Defense Evasion | Credential Access | Command and Control.
+
 En el contenido del laboratorio nos entregan un hash del archivo malicioso para posteriormente realizar los análisis y pruebas pertinentes en las plataformas de CTI (VirusTotal, Hybrid Analisis, Any.Run, etc)
 
 
